@@ -3,7 +3,7 @@
 # bakes exactly what the lock pins. See README.md.
 
 # Target MC version. Auto-bumped only when ALL mods have a compatible build.
-minecraft: "26.3"
+minecraft: "26.4"
 
 fabric:
   loader: "0.20.1"
@@ -21,7 +21,7 @@ mods:
 
 vanillatweaks:
   # VT MC family, kept in sync with the MC version by the updater.
-  version: "26.3"
+  version: "26.4"
   # Exact Vanilla Tweaks pack names: https://vanillatweaks.net/picker/datapacks/
   datapacks:
     - "afk display"

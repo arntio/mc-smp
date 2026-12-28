@@ -3,11 +3,11 @@
 # bakes exactly what the lock pins. See README.md.
 
 # Target MC version. Auto-bumped only when ALL mods have a compatible build.
-minecraft: "26.4"
+minecraft: "26.4.1"
 
 fabric:
   loader: "0.20.1"
-  installer: "1.1.2"
+  installer: "2.0.1"
 
 # Mods are Modrinth project slugs. The newest fabric build for the MC version
 # is pinned in manifest.lock.
